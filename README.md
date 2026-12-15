@@ -134,6 +134,7 @@ pods \]
 * [mycli](https://github.com/dbcli/myclia) - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
 * [adminer](https://github.com/vrana/adminer) - Database management in a single PHP file.
 * [Termgraph](https://github.com/mkaz/termgraph) - A python command-line tool which draws basic graphs in the terminal.
+* [eaa-wcag-action](https://github.com/limbslayer5/eaa-wcag-action) - Open-source (MIT) zero-dependency Node.js CLI and GitHub Action for checking e-commerce storefront HTML against WCAG 2.2 AA, European Accessibility Act (EAA), Google Consent Mode v2, and EU AI Act Art. 50 rules with SARIF 2.1.0 and Markdown PR reports.
 * [PHP Security]() 
 `disable_functions =exec,passthru,shell_exec,system,proc_open,popen,curl_exec,curl_multi_exec,parse_ini_file,show_source
 allow_url_fopen=Off
