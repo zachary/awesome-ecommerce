@@ -160,6 +160,7 @@ allow_url_include=Off
 * [rest api lumen](https://github.com/hasib32/rest-api-with-lumen) - A RESTful API boilerplate for Lumen micro-framework.
 * [puphpeteer](https://github.com/nesk/puphpeteer) - A Puppeteer bridge for PHP, supporting the entire API. Based on Rialto, a package to manage Node resources from PHP.
 * [isotope mail](https://github.com/manusa/isotope-mail) - Microservice based webmail client built with ReactJS and Spring.
+* [Shopevy](https://github.com/shopevy/platform) - Open-source Shopify alternative: pick a store template and change it with AI, with a dashboard for products, orders and payments.
 
 ## SEO
 #### Marketing
