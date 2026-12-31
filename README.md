@@ -166,6 +166,7 @@ allow_url_include=Off
 * [Leads](https://wordpress.org/support/plugin/leads/) - Provides in-depth visitor tracking and list collection + segmentation tools.
 * [Calls to Action](https://wordpress.org/support/plugin/cta/) - Provides template powered ad placement system for calls to action, sponsored adverts, and data collection efforts.
 * [Responsive Email Template](https://github.com/mjmlio/mjml) - MJML: the only framework that makes responsive-email easy.
+* [AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio) - Turn product photos into 9:16 e-commerce ad videos and short dramas with 80+ templates, packaging text checks, up to 2K export, upfront credit quotes, and automatic refunds on technical failures (Free $0, plans from $19/mo).
 
 #### Google Analytics
 * [Analytify](https://wordpress.org/plugins/wp-analytify/) - Google Analytics Dashboard for WordPress – by Analytify makes simple and complete Google Analytics for everywhere in WordPress (posts, pages and custom post types)
